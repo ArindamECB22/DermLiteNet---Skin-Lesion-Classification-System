@@ -185,7 +185,7 @@ The web application will open, allowing users to upload dermoscopic skin lesion 
 
 ## Author
 
-**Arindam Sarma**
+**Arindam**
 
 GitHub: https://github.com/ArindamECB22
 
