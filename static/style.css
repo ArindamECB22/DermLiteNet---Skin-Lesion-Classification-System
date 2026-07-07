@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #e9f0ff, #f7f9fc);
+    color: #1f2937;
+}
+
+/* Center container */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+/* Title (bigger for clarity) */
+h1 {
+    font-size: 38px;   /* increased */
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #111827;
+}
+
+/* Card-style form area (bigger + clearer) */
+.button-group {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    display: inline-block;
+    width: 100%;
+    max-width: 520px;
+}
+
+/* Input fields (LARGER TEXT + SPACING) */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    font-size: 18px;   /* increased */
+    outline: none;
+}
+
+input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 6px rgba(79, 70, 229, 0.3);
+}
+
+/* File input */
+input[type="file"] {
+    display: block;
+    margin: 0 auto 25px auto;
+    padding: 14px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="file"]:hover {
+    border-color: #60a5fa;
+}
+
+/* BUTTONS (BIG + CLEAR) */
+button {
+    background: linear-gradient(135deg, #4f46e5, #2563eb);
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    font-size: 18px;   /* increased */
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+    width: 100%;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.35);
+}
+
+/* Result section (bigger text) */
+.detected {
+    color: #dc2626;
+    font-size: 26px;   /* increased */
+    font-weight: 700;
+    margin-top: 35px;
+}
+
+.not-detected {
+    color: #16a34a;
+    font-size: 26px;   /* increased */
+    font-weight: 700;
+    margin-top: 35px;
+}
+
+h3, h4 {
+    margin-top: 12px;
+    color: #374151;
+    font-weight: 500;
+    font-size: 18px;   /* increased */
+}
+
+/* Smooth fade-in animation */
+.container h2, .container h3, .container h4 {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
